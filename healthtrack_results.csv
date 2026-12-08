@@ -1,0 +1,4 @@
+condition,confidence,symptoms,notice
+Fungal infection,41.5,"itching, nodal_skin_eruptions, continuous_sneezing","Educational model output, not a diagnosis"
+Allergy,33.5,"itching, nodal_skin_eruptions, continuous_sneezing","Educational model output, not a diagnosis"
+Drug Reaction,5.5,"itching, nodal_skin_eruptions, continuous_sneezing","Educational model output, not a diagnosis"
